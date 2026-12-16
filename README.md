@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hola, soy Gonzalo Reátegui 👋
 
-<!--
-**ZaloRT/ZaloRT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Sistemas de Información** en la Universidad Peruana de Ciencias Aplicadas (UPC), en Lima, Perú. Me interesan el **análisis de datos** y el **desarrollo de software**, y estoy buscando **prácticas preprofesionales**.
 
-Here are some ideas to get you started:
+Antes de la tecnología trabajé en ventas B2B y B2C: aprendí a trabajar con metas, clientes e información comercial, y hoy quiero llevar eso al mundo de los datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+
+**Datos:** Python · SQL · SQLite · Power BI · Excel · R
+**Desarrollo:** C# · .NET (WinForms) · Entity Framework · C++
+**Bases de datos:** diseño relacional · MongoDB (básico)
+
+## 📂 Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| Sistema de gestión de torneo de fútbol | Aplicación de escritorio por capas (datos, negocio y presentación) con base de datos relacional | C#, WinForms, Entity Framework, SQL |
+| Bot de Telegram | Bot personal que corre en un celular Android con Termux | Python, API de Telegram |
+
+## 🎓 Certificaciones
+
+- **Python for Everybody** (especialización, 5 cursos) – University of Michigan · Coursera
+- **Relational Database Design · The Structured Query Language (SQL) · Advanced Topics and Future Trends in Database Technologies** – University of Colorado Boulder · Coursera
+- **Ciencia de Datos 1: Exploratory Data Analysis** – Universidad Nacional de Ingeniería
+- **Power BI Intermedio-Avanzado** – Netzun
+
+## 📫 Contacto
+
+- LinkedIn: [linkedin.com/in/gonzalo-reategui-tello](https://www.linkedin.com/in/gonzalo-reategui-tello)
+- Correo: gsreategui_tello@hotmail.com
