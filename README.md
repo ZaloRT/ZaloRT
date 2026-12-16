@@ -14,7 +14,7 @@ Antes de la tecnología trabajé en ventas B2B y B2C: aprendí a trabajar con me
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| Bot de Telegram | Bot personal que corre en un celular Android con Termux | Python, API de Telegram |
+| [Bot de Telegram en Termux](https://github.com/ZaloRT/bot-telegram-termux) | Bot que convierte un celular Android antiguo en servidor de archivos y monitor de batería y temperatura | Python, asyncio, python-telegram-bot, Termux |
 
 ## 🎓 Certificaciones
 
