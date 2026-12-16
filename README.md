@@ -6,9 +6,9 @@ Antes de la tecnología trabajé en ventas B2B y B2C: aprendí a trabajar con me
 
 ## 🛠️ Tecnologías
 
-**Datos:** Python · SQL · SQLite · Power BI · Excel · R
-**Desarrollo:** C# · .NET (WinForms) · Entity Framework · C++
-**Bases de datos:** diseño relacional · MongoDB (básico)
+- **Datos:** Python · SQL · SQLite · Power BI · Excel · R
+- **Desarrollo:** C# · .NET (WinForms) · Entity Framework · C++
+- **Bases de datos:** diseño relacional · MongoDB (básico)
 
 ## 📂 Proyectos destacados
 
