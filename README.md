@@ -14,7 +14,6 @@ Antes de la tecnología trabajé en ventas B2B y B2C: aprendí a trabajar con me
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| Sistema de gestión de torneo de fútbol | Aplicación de escritorio por capas (datos, negocio y presentación) con base de datos relacional | C#, WinForms, Entity Framework, SQL |
 | Bot de Telegram | Bot personal que corre en un celular Android con Termux | Python, API de Telegram |
 
 ## 🎓 Certificaciones
